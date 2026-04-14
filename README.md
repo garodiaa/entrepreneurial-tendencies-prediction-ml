@@ -5,13 +5,13 @@
 [![Conference](https://img.shields.io/badge/Conference-ECCE%202025-red)](https://ieeexplore.ieee.org/abstract/document/11014042)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.0%2B-orange)](https://scikit-learn.org)
 
-## 📋 Overview
+## Overview
 
 This repository contains the implementation and documentation for a machine learning framework designed to predict entrepreneurial tendencies among university students in Bangladesh. The project leverages academic, demographic, and behavioral data to build and compare multiple classification models, with integrated explainable AI techniques (LIME) to interpret key factors influencing entrepreneurial intention.
 
 This research was presented at the **International Conference on Electrical, Computer and Communication Engineering (ECCE 2025)** and published in IEEE proceedings.
 
-### 🎯 Key Contributions
+### Key Contributions
 
 - **Comprehensive ML Framework**: Comparative analysis of 6+ classification algorithms
 - **Explainable AI Integration**: LIME-based interpretation for model transparency
@@ -23,7 +23,7 @@ This research was presented at the **International Conference on Electrical, Com
 
 ---
 
-## 📊 Methodology
+## Methodology
 
 ### 1. Data Preprocessing
 - Survey data cleaning and normalization
@@ -54,7 +54,7 @@ Comprehensive evaluation metrics:
 
 ---
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
 | Category | Tools & Libraries |
 |----------|-------------------|
@@ -113,7 +113,7 @@ entrepreneurial-tendencies-prediction-ml/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -177,7 +177,7 @@ Then open the notebooks in the `notebooks/` folder in this sequence:
 ---
 
 
-## 📖 Citation
+## Citation
 
 If you use this project or findings in your research, please cite it as:
 
@@ -198,7 +198,7 @@ If you use this project or findings in your research, please cite it as:
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for full details.
 
@@ -206,7 +206,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions! Whether it's bug fixes, feature enhancements, or improvements to documentation:
 
@@ -218,7 +218,7 @@ We welcome contributions! Whether it's bug fixes, feature enhancements, or impro
 
 ---
 
-## 📧 Contact & Support
+## Contact & Support
 
 For questions, suggestions, or collaboration inquiries:
 - Open an **Issue** in this repository
